@@ -1,11 +1,18 @@
 Welcome to Kai's gf wiki! (>.~)
 
-#  lovely
+#  lovelykai
 
-* [love](https://youtu.be/gh1cpXsiUAE)
-* [him](https://youtu.be/CxMEudZmwbE)
+* [Maxim #1](https://youtu.be/gh1cpXsiUAE)
+* [Henry #1](https://youtu.be/CxMEudZmwbE)
 
-#  신이 계신다면 들으소서
+#  ming
 
-* [나약했던 한 인간의](https://youtu.be/3gbDqN9upRc)
-* [외로운 싸움을 고독한 진실을](https://youtu.be/0nRzmvGMyG4)
+* [Victor #1](https://youtu.be/3gbDqN9upRc)
+* [Victor #2](https://youtu.be/0nRzmvGMyG4)
+
+# dong
+
+* [Dracula #1](https://youtu.be/_SM97iqMPaw)
+* [Dracula #2](https://youtu.be/lkJmaV8LkSg)
+* [Victor #1] (https://youtu.be/BRkyxAEHBHI)
+* [Jacqes #1] (https://youtu.be/5RYttPOhwXU)
