@@ -8,4 +8,4 @@ Welcome to Kai's gf wiki! (>.~)
 #  신이 계신다면 들으소서
 
 * [나약했던 한 인간의](https://youtu.be/3gbDqN9upRc)
-* [외로운 싸움을 고독한 진실을](https://www.ebssw.kr/)
+* [외로운 싸움을 고독한 진실을](https://youtu.be/0nRzmvGMyG4)
