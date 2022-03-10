@@ -14,5 +14,6 @@ Welcome to Kai's gf wiki! (>.~)
 
 * [Dracula #1](https://youtu.be/_SM97iqMPaw)
 * [Dracula #2](https://youtu.be/lkJmaV8LkSg)
-* [Victor #1] (https://youtu.be/BRkyxAEHBHI)
-* [Jacqes #1] (https://youtu.be/5RYttPOhwXU)
+* [Victor #1](https://youtu.be/BRkyxAEHBHI)
+* [Victor #2](https://youtu.be/bM1aCB5YOe0)
+* [Jacqes #1](https://youtu.be/5RYttPOhwXU)
