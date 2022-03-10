@@ -1,1 +1,1 @@
-Welcome to the sdhs24 wiki!
+Welcome to the ky'sgf wiki! (>.~)
