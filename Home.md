@@ -9,6 +9,7 @@ Welcome to Kai's gf wiki! (>.~)
 
 * [Victor #1](https://youtu.be/3gbDqN9upRc)
 * [Victor #2](https://youtu.be/0nRzmvGMyG4)
+* [Benhur #1](https://youtu.be/4qw2GLMCG2k)
 
 # dong
 
@@ -16,4 +17,6 @@ Welcome to Kai's gf wiki! (>.~)
 * [Dracula #2](https://youtu.be/lkJmaV8LkSg)
 * [Victor #1](https://youtu.be/BRkyxAEHBHI)
 * [Victor #2](https://youtu.be/bM1aCB5YOe0)
+* [Victor #3](https://youtu.be/xPoWJGIUNJI)
 * [Jacqes #1](https://youtu.be/5RYttPOhwXU)
+* [Eric #1](https://youtu.be/L1rcop5D2gU)
